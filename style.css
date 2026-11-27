@@ -30,6 +30,7 @@ a { color: inherit; text-decoration: none; }
 .envelope-button { position: relative; z-index: 1; display: grid; justify-items: center; gap: 29px; padding: 18px; border: 0; background: transparent; cursor: pointer; }
 .envelope-button:disabled { cursor: default; }
 .envelope-button:disabled:hover .envelope { transform: none; }
+.envelope-button.is-rejected .envelope { animation: envelope-shake .55s ease; }
 .envelope { position: relative; display: block; width: 190px; height: 132px; perspective: 700px; filter: drop-shadow(0 20px 24px rgba(112, 63, 81, .15)); transition: transform .35s ease; }
 .envelope-button:hover .envelope { transform: translateY(-7px) rotate(-2deg); }
 .envelope-back, .envelope-front, .envelope-flap, .envelope-letter { position: absolute; }
@@ -203,6 +204,7 @@ h1 em, h2 em { color: var(--rose); font-family: var(--script); font-weight: 400;
 .photo-grid .reveal:nth-child(6), .reasons-grid .reveal:nth-child(6) { transition-delay: .2s; }
 
 @keyframes pulse { 50% { transform: scale(1.12); } }
+@keyframes envelope-shake { 20%, 60% { transform: translateX(-8px) rotate(-4deg); } 40%, 80% { transform: translateX(8px) rotate(4deg); } }
 @keyframes orbit { to { transform: rotate(360deg); } }
 @keyframes cake-float { 50% { transform: translateY(-9px); } }
 @keyframes flicker { to { transform: rotate(5deg) scale(.93); } }

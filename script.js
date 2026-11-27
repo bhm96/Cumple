@@ -223,6 +223,10 @@ passwordForm.addEventListener("submit", (event) => {
   if (passwordInput.value.trim().toLowerCase() !== "gatito") {
     passwordFeedback.textContent = "Esa no es la palabra. Inténtalo otra vez o pide una pista.";
     passwordInput.select();
+    openLetterButton.classList.remove("is-rejected");
+    void openLetterButton.offsetWidth;
+    openLetterButton.classList.add("is-rejected");
+    window.setTimeout(() => openLetterButton.classList.remove("is-rejected"), 600);
     return;
   }
   passwordUnlocked = true;
