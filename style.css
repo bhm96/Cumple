@@ -130,7 +130,7 @@ h1 em, h2 em { color: var(--rose); font-family: var(--script); font-weight: 400;
 .timeline-dot { position: absolute; top: 24px; left: -29px; width: 14px; height: 14px; border: 4px solid var(--cream); border-radius: 50%; background: var(--rose); box-shadow: 0 0 0 1px #e4bdc8; }
 .timeline-label { color: var(--rose-dark); font-size: 11px; font-weight: 700; letter-spacing: .06em; }
 .timeline-entry h3 { margin: 8px 0 7px; font-family: var(--serif); font-size: 21px; font-weight: 500; }
-.timeline-entry p { max-width: 650px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.timeline-entry p { max-width: 650px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; text-align: justify; }
 
 .reasons-section { padding-top: 55px; padding-bottom: 115px; }
 .reasons-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -154,7 +154,7 @@ h1 em, h2 em { color: var(--rose); font-family: var(--script); font-weight: 400;
 .letter-card .eyebrow, .letter-card h2, .letter-copy, .letter-signoff { position: relative; }
 .letter-card .eyebrow { margin-bottom: 15px; text-align: center; }
 .letter-card h2 { margin-bottom: 25px; text-align: center; }
-.letter-copy { min-height: 230px; margin-bottom: 25px; color: #71636f; font-size: 13px; line-height: 2; white-space: pre-wrap; }
+.letter-copy { min-height: 230px; margin-bottom: 25px; color: #71636f; font-size: 13px; line-height: 2; text-align: justify; white-space: pre-wrap; }
 .letter-copy::after { display: inline-block; width: 1px; height: 1em; margin-left: 3px; background: var(--rose); content: ""; vertical-align: -2px; animation: blink .8s steps(2, start) infinite; }
 .letter-copy.is-complete::after { display: none; }
 .letter-signoff { margin: 0; color: #8b7884; font-family: var(--script); font-size: 19px; text-align: right; }
