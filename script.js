@@ -1,5 +1,10 @@
 const openingScreen = document.querySelector("#opening-screen");
 const openLetterButton = document.querySelector("#open-letter");
+const passwordForm = document.querySelector("#password-form");
+const passwordInput = document.querySelector("#opening-password");
+const forgotPasswordButton = document.querySelector("#forgot-password");
+const passwordHint = document.querySelector("#password-hint");
+const passwordFeedback = document.querySelector("#password-feedback");
 const siteShell = document.querySelector("#site-shell");
 const homeLink = document.querySelector(".wordmark");
 const musicButton = document.querySelector("#music-button");
@@ -32,6 +37,7 @@ let typingStarted = false;
 let heartTimer;
 let currentTrackIndex = 0;
 let activeAudio = birthdaySong;
+let passwordUnlocked = false;
 
 birthdaySong.src = musicTracks[currentTrackIndex];
 
@@ -54,6 +60,12 @@ homeLink.addEventListener("click", (event) => {
   musicButton.setAttribute("aria-pressed", "false");
   musicButton.setAttribute("aria-label", "Reproducir música");
   musicButton.title = "Reproducir música";
+  passwordUnlocked = false;
+  openLetterButton.disabled = true;
+  passwordForm.hidden = false;
+  passwordInput.value = "";
+  passwordHint.hidden = true;
+  passwordFeedback.textContent = "";
   siteShell.classList.remove("is-visible");
   siteShell.inert = true;
   openingScreen.classList.remove("is-hidden", "is-opening");
@@ -188,7 +200,7 @@ function startLetterTyping() {
   typeNext();
 }
 
-openLetterButton.addEventListener("click", () => {
+function openBirthdayPage() {
   if (openingScreen.classList.contains("is-opening")) return;
   window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   activeAudio = birthdaySong;
@@ -200,6 +212,29 @@ openLetterButton.addEventListener("click", () => {
     siteShell.classList.add("is-visible");
     heartTimer = window.setInterval(createHeart, 850);
   }, 720);
+}
+
+openLetterButton.addEventListener("click", () => {
+  if (passwordUnlocked) openBirthdayPage();
+});
+
+passwordForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (passwordInput.value.trim().toLowerCase() !== "gatito") {
+    passwordFeedback.textContent = "Esa no es la palabra. Inténtalo otra vez o pide una pista.";
+    passwordInput.select();
+    return;
+  }
+  passwordUnlocked = true;
+  passwordFeedback.textContent = "";
+  passwordForm.hidden = true;
+  openLetterButton.disabled = false;
+  openLetterButton.click();
+});
+
+forgotPasswordButton.addEventListener("click", () => {
+  passwordHint.hidden = false;
+  passwordFeedback.textContent = "";
 });
 
 document.querySelectorAll(".photo-frame img").forEach((image) => {

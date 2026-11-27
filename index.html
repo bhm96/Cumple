@@ -15,7 +15,7 @@
 <body>
   <div class="opening-screen" id="opening-screen">
     <div class="opening-glow" aria-hidden="true"></div>
-    <button class="envelope-button" id="open-letter" type="button" aria-label="Abrir la sorpresa de cumpleaños">
+    <button class="envelope-button" id="open-letter" type="button" aria-label="Abrir el sobre" disabled>
       <span class="envelope" aria-hidden="true">
         <span class="envelope-back"></span>
         <span class="envelope-letter"><span>Para mi amor,</span><span>con amor 💕</span></span>
@@ -23,9 +23,19 @@
         <span class="envelope-front"></span>
         <span class="envelope-heart">♡</span>
       </span>
-      <span class="open-prompt">Toca para abrir <span aria-hidden="true">💌</span></span>
+      <span class="open-prompt">Sobre cerrado <span aria-hidden="true">💌</span></span>
     </button>
-    <p class="opening-note">Hice algo especial para ti</p>
+    <form class="password-form" id="password-form">
+      <label class="password-label" for="opening-password">Escribe la palabra secreta para abrir tu sorpresa</label>
+      <div class="password-row">
+        <input class="password-input" id="opening-password" type="password" placeholder="Contraseña" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="password-feedback password-hint" required>
+        <button class="password-submit" type="submit">Abrir sorpresa</button>
+      </div>
+      <button class="forgot-password" id="forgot-password" type="button">¿Olvidaste la contraseña?</button>
+      <p class="password-hint" id="password-hint" hidden>Pista: ¿cómo me llamas? 🐱</p>
+      <p class="password-feedback" id="password-feedback" role="status" aria-live="polite"></p>
+    </form>
+    <p class="opening-note">Solo tú sabes la palabra secreta <span aria-hidden="true">♡</span></p>
   </div>
 
   <div class="site-shell" id="site-shell" inert>
