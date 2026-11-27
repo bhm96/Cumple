@@ -220,9 +220,12 @@ openLetterButton.addEventListener("click", () => {
 
 passwordForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  if (passwordInput.value.trim().toLowerCase() !== "gatito") {
-    passwordFeedback.textContent = "Esa no es la palabra. Inténtalo otra vez o pide una pista.";
-    passwordInput.select();
+  const enteredPassword = passwordInput.value.trim();
+  if (!enteredPassword || enteredPassword.toLowerCase() !== "gatito") {
+    passwordFeedback.textContent = enteredPassword
+      ? "Esa no es la palabra. Inténtalo otra vez o pide una pista."
+      : "ESO NO ESTA BIEN MI AMOR";
+    if (enteredPassword) passwordInput.select();
     openLetterButton.classList.remove("is-rejected");
     void openLetterButton.offsetWidth;
     openLetterButton.classList.add("is-rejected");
