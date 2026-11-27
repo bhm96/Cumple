@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f8">
+  <meta name="description" content="Una sorpresa de cumpleaños hecha con mucho amor.">
+  <title>Para mi amor, con todo mi amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="opening-screen" id="opening-screen">
+    <div class="opening-glow" aria-hidden="true"></div>
+    <button class="envelope-button" id="open-letter" type="button" aria-label="Abrir la sorpresa de cumpleaños">
+      <span class="envelope" aria-hidden="true">
+        <span class="envelope-back"></span>
+        <span class="envelope-letter"><span>Para mi amor,</span><span>con amor 💕</span></span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-heart">♡</span>
+      </span>
+      <span class="open-prompt">Toca para abrir <span aria-hidden="true">💌</span></span>
+    </button>
+    <p class="opening-note">Hice algo especial para ti</p>
+  </div>
+
+  <div class="site-shell" id="site-shell" inert>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Cerrar sobre" title="Cerrar sobre">
+        <span class="wordmark-icon" aria-hidden="true">💌</span>
+        <span class="wordmark-label">Cerrar sobre</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#recuerdos">Recuerdos</a>
+        <a href="#carta">Mi carta</a>
+      </nav>
+      <span class="header-note">hecho con amor <span aria-hidden="true">♡</span></span>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="inicio">
+        <div class="hero-decoration hero-decoration-one" aria-hidden="true">✦</div>
+        <div class="hero-decoration hero-decoration-two" aria-hidden="true">♡</div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Hoy todo es por ti <span></span></p>
+          <h1>¡Feliz cumpleaños,<br><em>amor!</em></h1>
+          <p class="hero-subtitle">A la persona que hace más bonito cada uno de mis días.</p>
+          <a class="pill-button" href="#nosotros">Nuestra historia <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Ilustración decorativa de un pastel de cumpleaños">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✦</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✧</span>
+          <div class="cake">
+            <div class="cake-candle"><span class="candle-flame"></span></div>
+            <div class="cake-top"><span class="cake-icing"></span></div>
+            <div class="cake-layer cake-layer-top"><span class="cake-drip drip-one"></span><span class="cake-drip drip-two"></span><span class="cake-drip drip-three"></span></div>
+            <div class="cake-layer cake-layer-bottom"><span class="cake-drip drip-four"></span><span class="cake-drip drip-five"></span><span class="cake-drip drip-six"></span></div>
+            <div class="cake-plate"></div>
+          </div>
+          <span class="cake-heart heart-one" aria-hidden="true">♡</span>
+          <span class="cake-heart heart-two" aria-hidden="true">♡</span>
+        </div>
+        <span class="hero-bottom-note">un día tan especial como tú <span aria-hidden="true">♡</span></span>
+      </section>
+
+      <section class="story-section section-wrap" id="nosotros">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Desde aquel día <span aria-hidden="true">♡</span></p>
+          <h2>Cada momento contigo<br>es mi <em>favorito.</em></h2>
+          <p>Y desde el 25 de septiembre de 2018, mi vida tiene un montón de capítulos más bonitos.</p>
+        </div>
+        <div class="counter-card reveal" aria-label="Tiempo que llevamos juntos">
+          <div class="counter-topline"><span class="counter-heart">♡</span> Y contando... <span class="counter-heart">♡</span></div>
+          <div class="counter-grid" id="relationship-counter">
+            <div class="counter-unit"><span class="counter-number" data-counter="years">—</span><span class="counter-label">años</span></div>
+            <span class="counter-separator" aria-hidden="true">·</span>
+            <div class="counter-unit"><span class="counter-number" data-counter="months">—</span><span class="counter-label">meses</span></div>
+            <span class="counter-separator" aria-hidden="true">·</span>
+            <div class="counter-unit"><span class="counter-number" data-counter="days">—</span><span class="counter-label">días</span></div>
+            <span class="counter-separator" aria-hidden="true">·</span>
+            <div class="counter-unit"><span class="counter-number" data-counter="hours">—</span><span class="counter-label">horas</span></div>
+          </div>
+          <p class="counter-footer">de aventuras, aprendizajes y mucho amor</p>
+        </div>
+      </section>
+
+      <section class="gallery-section section-wrap" id="recuerdos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nuestra pequeña colección <span aria-hidden="true">♡</span></p>
+          <h2>Momentos que guardo<br><em>cerquita del corazón.</em></h2>
+          <p>Pequeños pedacitos de nuestra historia que siempre quiero guardar.</p>
+        </div>
+        <div class="photo-grid">
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_0243.jpg" alt="Un recuerdo especial de los dos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_0243.jpg</strong></span></div>
+            <figcaption>Ese día que no queríamos que terminara <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_2557.jpeg" alt="Un momento feliz compartido"><span class="photo-placeholder">Añade aquí<br><strong>IMG_2557.jpeg</strong></span></div>
+            <figcaption>Tu sonrisa, mi lugar favorito <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_4620.jpeg" alt="Un recuerdo cotidiano de los dos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_4620.jpeg</strong></span></div>
+            <figcaption>Una aventura más para nuestra historia <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_7517.jpeg" alt="Otro recuerdo especial juntos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_7517.jpeg</strong></span></div>
+            <figcaption>Hasta lo simple es especial contigo <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_6018.jpeg" alt="Un momento inolvidable juntos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_6018.jpeg</strong></span></div>
+            <figcaption>De mis recuerdos favoritos, siempre <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_6019.jpeg" alt="Una foto bonita de los dos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_6019.jpeg</strong></span></div>
+            <figcaption>Y los mejores momentos aún nos esperan <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_4059.jpeg" alt="Un viaje o aventura juntos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_4059.jpeg</strong></span></div>
+            <figcaption>Un recuerdo más para nuestra colección <span>♡</span></figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <div class="photo-frame"><img src="img/IMG_6171.jpeg" alt="Otro recuerdo especial juntos"><span class="photo-placeholder">Añade aquí<br><strong>IMG_6171.jpeg</strong></span></div>
+            <figcaption>Otro momento bonito para guardar <span>♡</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="timeline-section section-wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nuestra historia, paso a paso <span aria-hidden="true">♡</span></p>
+          <h2>Esto también es<br><em>nuestra historia.</em></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">👑 Agosto de 2016</span>
+            <h3>Donde todo empezó</h3>
+            <p>En Guasuntos, tú eras la reina y yo tuve la suerte de ser tu caballero. En ese momento no imaginaba que estaba conociendo a la mujer que terminaría convirtiéndose en el amor de mi vida. Todavía no éramos nada, pero ya había algo especial entre nosotros… ¡hasta te ponías celosa! Y aunque quizá no lo decíamos, ahí empecé a sentir que yo también te importaba.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">📱 Septiembre de 2016</span>
+            <h3>Nuestras conversaciones</h3>
+            <p>Empezamos a hablar por mensajes y, sin darme cuenta, tus mensajes se convirtieron en una de las partes más bonitas de mis días. Poco a poco fuimos acercándonos, conociéndonos y creando esa confianza que sería el comienzo de nuestra historia. Esperar un mensaje tuyo ya era motivo para sonreír.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">☕ Octubre de 2016</span>
+            <h3>El viaje por un café</h3>
+            <p>Viajé hasta acá solo para verte. Quizá para otros era simplemente tomar un café, pero para mí significaba poder estar un ratito contigo. Todos esos kilómetros valieron la pena por compartir esa tarde a tu lado. Desde entonces, cualquier café contigo tiene algo especial.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">👵 2018</span>
+            <h3>Conociendo a tu familia… a lo inesperado</h3>
+            <p>Nuestra primera presentación con tu familia no fue en una cena elegante ni en una ocasión planeada. Tu abuelita nos encontró en la calle justo cuando te estaba dejando en casa. Fue inesperado y seguro nunca se nos va a olvidar. Así, de una manera muy nuestra, empecé a conocer a las personas importantes de tu vida.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">🚗 Noviembre de 2022</span>
+            <h3>Rumbo a Colombia</h3>
+            <p>Nuestro primer viaje juntos fue para celebrar tu cumpleaños. Recuerdo la carretera, tenerte a mi lado y sentir que comenzábamos una aventura distinta. Mientras manejaba, pensaba en lo afortunado que era de compartir ese viaje contigo. Colombia fue mucho más que un destino: fue un recuerdo precioso que nos unió todavía más.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">🏥 Diciembre de 2023</span>
+            <h3>Juntos en los días difíciles</h3>
+            <p>Cuando tuviste tu operación, estuve contigo en el hospital porque quería acompañarte y cuidarte. No siempre se puede quitarle a la persona que amas los momentos difíciles, pero sí se puede estar a su lado para que no tenga que pasarlos sola. Amarte también significa apoyarte, cuidarte y tomarte de la mano cuando más lo necesitas.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">✈️ Aventuras contigo</span>
+            <h3>Panamá, Galápagos y San Andrés</h3>
+            <p>Hemos conocido lugares hermosos, pero lo que más me gusta de cada viaje es vivirlo contigo. Panamá, Galápagos, San Andrés y cada aventura que hemos compartido tienen un pedacito de nuestra historia. Contigo, cualquier lugar se vuelve especial y el mundo parece mucho más bonito.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">🎂 Hoy</span>
+            <h3>Celebrando tu vida</h3>
+            <p>Hoy celebro tu cumpleaños y, sobre todo, celebro la suerte de tenerte en mi vida. Gracias por acompañarme, apoyarme en todo y compartir conmigo tantos momentos: los felices, los difíciles, las risas, las peleas y también las reconciliaciones. Después de tantos años, sigo agradeciendo cada día que nuestros caminos se hayan encontrado. Te amo, mi princesita.</p>
+          </article>
+          <article class="timeline-entry reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">💫</span>
+            <h3>Lo que viene…</h3>
+            <p>Nuestra historia todavía tiene muchas páginas por escribir. Nos esperan más viajes, más cafés, más cumpleaños, más abrazos y un montón de recuerdos nuevos. No sé exactamente qué aventuras nos traerá el futuro, pero sí sé que quiero seguir viviéndolas contigo. Esto es solo el comienzo, mi amor. 💖</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reasons-section section-wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Podría escribir un libro <span aria-hidden="true">♡</span></p>
+          <h2>Seis de mis razones<br><em>para quererte.</em></h2>
+          <p>Toca cada tarjeta para descubrir una razón.</p>
+        </div>
+        <div class="reasons-grid">
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número uno" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">01</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">Tu forma de hacerme reír, incluso en los días más largos. <span>♡</span></span></span>
+          </button>
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número dos" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">02</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">La ternura con la que cuidas a las personas que quieres. <span>♡</span></span></span>
+          </button>
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número tres" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">03</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">Que a tu lado hasta lo cotidiano se siente especial. <span>♡</span></span></span>
+          </button>
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número cuatro" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">04</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">Tu fuerza, tu corazón y la manera en que nunca dejas de brillar. <span>♡</span></span></span>
+          </button>
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número cinco" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">05</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">Todas las aventuras, conversaciones y sueños que compartimos. <span>♡</span></span></span>
+          </button>
+          <button class="reason-card reveal" type="button" aria-label="Descubrir razón número seis" aria-pressed="false">
+            <span class="reason-inner"><span class="reason-front"><span class="reason-number">06</span><span class="reason-hint">toca para descubrir <span>↗</span></span></span><span class="reason-back">Porque eres tú. Y no cambiaría eso por nada del mundo. <span>♡</span></span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="letter-section section-wrap" id="carta">
+        <div class="letter-decoration" aria-hidden="true">♡</div>
+        <article class="letter-card reveal">
+          <p class="eyebrow">Unas palabras para ti <span aria-hidden="true">♡</span></p>
+          <h2>Mi <em>amor,</em></h2>
+          <p class="letter-copy" id="letter-copy" aria-label="¡Feliz cumpleaños, mi princesita hermosa! 💖🎂 Hoy es un día muy especial porque celebramos la vida de una persona maravillosa: tú. Quiero que sepas cuánto te amo y lo feliz que me hace tenerte a mi lado. Después de estos ocho años juntos, miro todo lo que hemos vivido y siento una enorme gratitud por cada momento que hemos compartido. Hemos viajado, conocido lugares y creado recuerdos que siempre llevaré en el corazón. También hemos pasado por días difíciles, desacuerdos y peleas, pero incluso en esos momentos hemos aprendido, crecido y encontrado la manera de seguir adelante. Y, por supuesto, hemos tenido muchísimos momentos felices, llenos de risas, cariño y complicidad. Cada etapa de nuestra historia es parte de lo que somos, y no cambiaría por nada todo lo que hemos vivido juntos. Gracias por ser mi compañera, por tu cariño, por tu paciencia y por todas las formas en que haces que mi vida sea más bonita. Me encanta compartir mis días contigo, apoyarte, reírnos juntos y soñar con todas las aventuras que todavía nos esperan. Ojalá la vida nos regale muchos más viajes, abrazos, celebraciones y recuerdos para guardar. En tu cumpleaños deseo que recibas todo el amor y la felicidad que mereces. Que este nuevo año de vida venga lleno de sueños cumplidos, sonrisas, salud y momentos hermosos. Yo quiero seguir estando a tu lado, acompañándote y celebrando cada paso que des. Te amo muchísimo, mi princesita. Gracias por estos ocho años tan especiales y por ser tú. ¡Feliz cumpleaños, mi amor! 💕🎉" aria-live="polite"></p>
+          <p class="letter-signoff">Con todo mi amor, <span>siempre ♡</span></p>
+        </article>
+      </section>
+
+      <section class="surprise-section section-wrap reveal">
+        <span class="surprise-sparkle" aria-hidden="true">✦</span>
+        <p class="eyebrow">Y todavía falta algo... <span aria-hidden="true">♡</span></p>
+        <h2>Una última sorpresa...</h2>
+        <button class="gift-button" id="gift-button" type="button" aria-expanded="false">¿Quieres tu regalo? <span aria-hidden="true">♡</span></button>
+        <p class="gift-reveal" id="gift-reveal" hidden>Cupón válido para pedir lo que sea... con consideración 💝</p>
+        <span class="surprise-sparkle sparkle-bottom" aria-hidden="true">✧</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hecho para ti, amor <span aria-hidden="true">♡</span></p>
+      <p>Hoy, mañana y siempre.</p>
+    </footer>
+    <button class="music-button" id="music-button" type="button" aria-label="Reproducir música" aria-pressed="false" title="Reproducir música">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span class="music-label">Música</span>
+    </button>
+  </div>
+
+  <audio id="birthday-song" preload="none"></audio>
+  <audio id="gift-song" src="audio/Que Dios Te Bendiga, Peter Manjarrés Y Sergio Luis Rodríguez - Video Letra.mp3" preload="none"></audio>
+</body>
+</html>
